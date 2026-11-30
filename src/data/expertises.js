@@ -1,0 +1,111 @@
+// Shared by the Home cards and the Expertises page
+export const expertises = [
+  {
+    id: "traitement-eaux-usees",
+    icon: "Droplets",
+    label: "Traitement des eaux usées",
+    sub: "Domestiques & Industrielles",
+    title: "Traitement des Eaux Usées",
+    desc: "Conception et réalisation de stations d'épuration biologiques, physico-chimiques et membranaires conformes aux normes environnementales.",
+    heading: "Des eaux traitées, un environnement préservé",
+    intro:
+      "Nous concevons et réalisons des stations d'épuration adaptées à vos effluents domestiques et industriels, dans le respect des normes de rejet en vigueur.",
+    skills: [
+      "Stations d'épuration biologiques",
+      "Traitement physico-chimique",
+      "Bioréacteurs à membranes",
+      "Valorisation et traitement des boues",
+    ],
+    image: "/images/realisations/water_treatment_plant_1786389558168.jpg",
+  },
+  {
+    id: "eaux-process",
+    icon: "Settings",
+    label: "Traitement des eaux de process",
+    sub: "Traitement & Conditionnement",
+    title: "Eaux de Process",
+    desc: "Filtration, adoucissement et conditionnement de l'eau industrielle pour garantir la qualité exigée par vos procédés de fabrication.",
+    heading: "Une eau sur mesure pour vos procédés industriels",
+    intro:
+      "Nous traitons et conditionnons l'eau de vos lignes de production pour garantir la qualité exigée par vos procédés de fabrication.",
+    skills: [
+      "Filtration multi-média",
+      "Adoucissement",
+      "Déminéralisation",
+      "Conditionnement sur mesure",
+    ],
+    image: "/images/realisations/process_water_1786389589548.jpg",
+  },
+  {
+    id: "station-pompage",
+    icon: "Factory",
+    label: "Stations de pompage",
+    sub: "Eau Potable",
+    title: "Stations de Pompage",
+    desc: "Ingénierie complète et clés en main pour l'adduction, le transfert et la distribution d'eau potable avec télésurveillance SCADA.",
+    heading: "Transport intelligent de l'eau potable et brute",
+    intro:
+      "Véritables cœurs des réseaux hydrauliques, nos stations de pompage sont conçues pour acheminer l'eau avec une efficacité maximale. Nous intégrons des groupes électropompes de dernière génération couplés à des systèmes d'automatisation poussés.",
+    skills: [
+      "Dimensionnement hydraulique complet",
+      "Fourniture et montage de groupes électropompes",
+      "Stations de reprise et surpresseurs",
+      "Armoires de commande et automatisation (SCADA)",
+    ],
+    image: "/images/realisations/pumping_station_1786389581305.jpg",
+  },
+  {
+    id: "station-relevage",
+    icon: "CircleArrowUp",
+    label: "Stations de relevage",
+    sub: "& de Refoulement",
+    title: "Stations de Relevage",
+    desc: "Réalisation de postes de relevage compacts ou enterrés pour l'évacuation des eaux usées vers les réseaux d'assainissement.",
+    heading: "Évacuer les eaux usées en toute fiabilité",
+    intro:
+      "Nous réalisons des postes de relevage compacts ou enterrés pour acheminer les eaux usées vers les réseaux d'assainissement, même en terrain difficile.",
+    skills: [
+      "Postes de relevage compacts",
+      "Postes enterrés",
+      "Pompes submersibles",
+      "Refoulement vers le réseau",
+    ],
+    image: "/images/realisations/desalination_facility_1786389566728.jpg",
+  },
+  {
+    id: "osmose-inverse",
+    icon: "WavesHorizontal",
+    label: "Osmose inverse & dessalement",
+    sub: "Unités Sur Mesure",
+    title: "Osmose Inverse & Dessalement",
+    desc: "Production d'eau ultra-pure et dessalement par osmose inverse à haute pression pour l'industrie et les collectivités.",
+    heading: "De l'eau ultra-pure à partir de toute ressource",
+    intro:
+      "Nos unités d'osmose inverse produisent une eau de haute qualité à partir d'eau de mer, d'eau saumâtre ou d'eau de forage, pour l'industrie et les collectivités.",
+    skills: [
+      "Dessalement d'eau de mer",
+      "Traitement d'eau saumâtre",
+      "Production d'eau ultra-pure",
+      "Unités conçues sur mesure",
+    ],
+    image: "/images/osmose.png",
+  },
+  {
+    id: "negoce-equipements",
+    icon: "Wrench",
+    label: "Négoce d'équipements",
+    sub: "Hydrauliques & Électromécaniques",
+    title: "Négoce d'Équipements",
+    desc: "Fourniture de pompes, vannes, débitmètres et armoires électriques certifiés pour l'industrie de l'eau.",
+    heading: "Des équipements fiables, livrés et garantis",
+    intro:
+      "Nous fournissons des équipements hydrauliques et électromécaniques certifiés, sélectionnés pour leur robustesse et adaptés à vos installations.",
+    skills: [
+      "Pompes et groupes électropompes",
+      "Vannes et robinetterie",
+      "Débitmètres et instrumentation",
+      "Armoires électriques",
+    ],
+    image: "/images/hero1.png",
+  },
+];
