@@ -69,7 +69,7 @@ export default function Home() {
               <Link to="/expertises" className="inline-flex items-center gap-3 bg-[#00A859] hover:bg-[#009049] text-white px-8 py-4 font-semibold tracking-wide transition-all duration-200 hover:shadow-xl hover:shadow-emerald-900/30 text-sm">
                 Nos Pôles d'Expertise <Arrow />
               </Link>
-              <Link to="/contact" className="inline-flex items-center gap-3 border border-white/30 hover:border-[#00A859] text-white px-8 py-4 font-semibold tracking-wide transition-all duration-200 text-sm hover:bg-[#00A859]/10">
+              <Link to="/devis" className="inline-flex items-center gap-3 border border-white/30 hover:border-[#00A859] text-white px-8 py-4 font-semibold tracking-wide transition-all duration-200 text-sm hover:bg-[#00A859]/10">
                 Demander un Devis
               </Link>
             </motion.div>
@@ -165,7 +165,7 @@ export default function Home() {
                 Notre équipe d'ingénieurs analyse votre besoin et vous propose une solution technique sur mesure, de l'étude initiale à l'exploitation.
               </p>
               <div className="flex flex-wrap gap-4">
-                <Link to="/contact" className="inline-flex items-center gap-3 bg-[#00A859] hover:bg-[#009049] text-white px-8 py-4 font-semibold tracking-wide transition-all text-sm hover:shadow-xl hover:shadow-emerald-900/30">
+                <Link to="/devis" className="inline-flex items-center gap-3 bg-[#00A859] hover:bg-[#009049] text-white px-8 py-4 font-semibold tracking-wide transition-all text-sm hover:shadow-xl hover:shadow-emerald-900/30">
                   Demander un Devis Gratuit <Arrow />
                 </Link>
                 <a href="tel:+212660654484" className="inline-flex items-center gap-3 border border-white/20 hover:border-[#00A859] text-white px-8 py-4 font-semibold tracking-wide transition-all text-sm hover:bg-[#00A859]/10">

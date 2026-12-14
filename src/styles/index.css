@@ -3,15 +3,6 @@
 @tailwind utilities;
 
 
-@font-face {
-  font-family: 'D-DINExp';
-  font-style: normal;
-  font-weight: 400;
-  src: url('chrome-extension://difoiogjjojoaoomphldepapgpbgkhkb/fonts/D-DINExp.woff2') format('woff2');
-  unicode-range: U+0030-0039;
-  /* 范围包括数字 0-9 */
-}
-
 /* ---- Palette taken from the original site ---- */
 :root { --navy: #0a2540; --dark: #050e1a; --green: #00a859; --green-dark: #009049; --light: #f8fafc; }
 html { scroll-behavior: smooth; }

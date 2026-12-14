@@ -5,6 +5,7 @@ import About from "./pages/About.jsx";
 import Expertises from "./pages/Expertises.jsx";
 import Realisations from "./pages/Realisations.jsx";
 import Contact from "./pages/Contact.jsx";
+import Devis from "./pages/Devis.jsx";
 
 export default function App() {
   return (
@@ -15,6 +16,7 @@ export default function App() {
         <Route path="/expertises" element={<Expertises />} />
         <Route path="/realisations" element={<Realisations />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/devis" element={<Devis />} />
         <Route path="*" element={<Home />} />
       </Route>
     </Routes>

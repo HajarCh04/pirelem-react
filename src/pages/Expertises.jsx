@@ -104,7 +104,7 @@ export default function Expertises() {
               />
 
               <Link
-                to="/contact"
+                to="/devis"
                 className="inline-flex items-center gap-3 bg-[#00A859] hover:bg-[#009049] text-white px-8 py-4 font-semibold tracking-wide transition-all text-sm mt-10"
               >
                 En savoir plus & Demander un Devis <Arrow />

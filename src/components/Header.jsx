@@ -62,7 +62,7 @@ export default function Header() {
               <NavLink to="/contact" className={linkCls}>Contact</NavLink>
             </nav>
 
-            <Link to="/contact"
+            <Link to="/devis"
               className="hidden lg:inline-flex items-center gap-3 bg-[#00A859] hover:bg-[#009049] text-white px-6 py-3 font-semibold text-sm tracking-wide transition-all duration-200 hover:shadow-lg hover:shadow-emerald-900/20">
               Demander un Devis <Arrow />
             </Link>
@@ -83,7 +83,7 @@ export default function Header() {
             <Link to="/expertises" className="block py-2.5 font-semibold text-[#0A2540]">Pôles d'Expertise</Link>
             <Link to="/realisations" className="block py-2.5 font-semibold text-[#0A2540]">Réalisations</Link>
             <Link to="/contact" className="block py-2.5 font-semibold text-[#0A2540]">Contact</Link>
-            <Link to="/contact" className="inline-flex items-center gap-3 bg-[#00A859] text-white px-6 py-3 font-semibold text-sm mt-2">
+            <Link to="/devis" className="inline-flex items-center gap-3 bg-[#00A859] text-white px-6 py-3 font-semibold text-sm mt-2">
               Demander un Devis <Arrow />
             </Link>
           </div>
